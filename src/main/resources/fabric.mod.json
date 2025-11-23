@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "ultimapea",
+	"version": "${version}",
+	"name": "Ultimapea",
+	"description": "This is a mod made by MildGlitch.",
+	"authors": [
+		"MildGlitch"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/ultimapea/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mildglitch.ultimapea.Ultimapea"
+		],
+		"client": [
+			"com.mildglitch.ultimapea.UltimapeaClient"
+		],
+		"fabric-datagen": [
+			"com.mildglitch.ultimapea.UltimapeaDataGenerator"
+		]
+	},
+	"mixins": [
+		"ultimapea.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
